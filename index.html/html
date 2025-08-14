@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rafat Dev</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+<header>
+    <div class="logo">Rafat Dev</div>
+    <nav>
+        <ul>
+            <li><a href="#">الرئيسية</a></li>
+            <li><a href="#services">خدمات</a></li>
+            <li><a href="#footer">تواصل</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>نحو حلول ويب مبتكرة!</h1>
+    <p>تصميم وتطوير مواقع ويب جذابة وسريعة الاستجابة.</p>
+    <button>اطلب خدمتي الآن</button>
+</section>
+
+<section class="services" id="services">
+    <div class="service-card">
+        <i class="fas fa-laptop-code"></i>
+        <h3>تصميم مواقع HTML/CSS</h3>
+        <p>مواقع عصرية وسهلة الاستخدام تناسب جميع الأجهزة.</p>
+    </div>
+    <div class="service-card">
+        <i class="fas fa-mobile-alt"></i>
+        <h3>تطوير تطبيقات الجوال</h3>
+        <p>تطبيقات متوافقة مع أنظمة Android و iOS.</p>
+    </div>
+    <div class="service-card">
+        <i class="fas fa-palette"></i>
+        <h3>تصميم واجهات جذابة</h3>
+        <p>تجربة مستخدم رائعة وتصميم واجهات مبتكرة.</p>
+    </div>
+</section>
+
+<footer id="footer">
+    © 2025 Rafat Dev. جميع الحقوق محفوظة.
+</footer>
+
+</body>
+</html>
